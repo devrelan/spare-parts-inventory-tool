@@ -12,7 +12,7 @@
 Monthly sales of car parts, Jan 1998 – Mar 2002 (51 months).
 - 2,674 parts in the raw file → 165 removed (missing months) → 2,509 complete
 - 1,559 parts sold in at least 6 of the 39 training months
-- 100 parts selected for the model (T486–T965)
+- 100 parts selected by systematic sampling (every 15th qualifying part, T486–T2596)
 - Unit costs are synthetic (₹200–15,000), as the dataset has no prices
 
 Source: Godahewa, R., Bergmeir, C., Webb, G., Hyndman, R.J., & Montero-Manso, P. (2020). Car Parts Dataset (with Missing Values). Zenodo. doi:10.5281/zenodo.4656022
@@ -20,7 +20,7 @@ Source: Godahewa, R., Bergmeir, C., Webb, G., Hyndman, R.J., & Montero-Manso, P.
 ## Progress
 - [x] Phase 0 – Project setup
 - [x] Phase 1 – Data preparation (Power Query pipeline, calendar, assumptions, data dictionary)
-- [ ] Phase 2 – Demand classification (ADI / CV²)
+- [x] Phase 2 – Demand classification (ADI / CV²): 81% intermittent, 19% lumpy, 0% smooth
 - [ ] Phase 3 – Forecasting methods (Moving Average, SES, Croston, SBA, TSB)
 - [ ] Phase 4 – Inventory policy (safety stock, reorder point, EOQ)
 - [ ] Phase 5 – Service vs cost trade-off and backtest

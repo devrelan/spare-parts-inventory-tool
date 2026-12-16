@@ -21,7 +21,7 @@ Source: Godahewa, R., Bergmeir, C., Webb, G., Hyndman, R.J., & Montero-Manso, P.
 - [x] Phase 0 – Project setup
 - [x] Phase 1 – Data preparation (Power Query pipeline, calendar, assumptions, data dictionary)
 - [x] Phase 2 – Demand classification (ADI / CV²): 81% intermittent, 19% lumpy, 0% smooth
-- [ ] Phase 3 – Forecasting methods (Moving Average, SES, Croston, SBA, TSB)
+- [ ] Phase 3 – Forecasting methods (Moving Average, SES, Croston, SBA): built and scaled to 100 parts; accuracy scoring in progress
 - [ ] Phase 4 – Inventory policy (safety stock, reorder point, EOQ)
 - [ ] Phase 5 – Service vs cost trade-off and backtest
 - [ ] Phase 6 – Action list

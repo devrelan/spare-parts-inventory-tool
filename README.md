@@ -18,10 +18,12 @@ Monthly sales of car parts, Jan 1998 – Mar 2002 (51 months).
 Source: Godahewa, R., Bergmeir, C., Webb, G., Hyndman, R.J., & Montero-Manso, P. (2020). Car Parts Dataset (with Missing Values). Zenodo. doi:10.5281/zenodo.4656022
 
 ## Key findings so far
-![Demand profile dashboard](images/page1_demand_profile.png)
 - **Demand pattern:** 81% of parts are intermittent and 19% lumpy; none sell regularly.
 - **Forecasting:** demand fell 27% in the test year (Apr 2001 – Mar 2002), and every method over-forecast. Croston-type methods over-forecast most because of their long memory, a sign of parts ageing toward obsolescence.
 - **Measuring accuracy:** MAD favoured the moving average partly because it rewards forecasting zero on intermittent demand. RMSE gave a more balanced picture, so each part's method is chosen by lowest RMSE.
+  
+## Dashboard preview
+![Demand profile dashboard](images/page1_demand_profile.png)
 
 
 ## Progress
